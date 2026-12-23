@@ -1,0 +1,102 @@
+{
+  "likes": {
+    "goku-vs-saitama-10": 1421,
+    "goku-ssj4-vs-saitama": 985,
+    "gojo-vs-12-anime": 2130,
+    "saitama-vs-all-might": 1764
+  },
+  "comments": {
+    "goku-vs-saitama-10": [
+      {
+        "id": "c-1797997949451-xzo3",
+        "author": "Tester",
+        "text": "Awesome crossover fight!",
+        "likes": 0,
+        "createdAt": "2026-12-23T03:52:29.451Z"
+      },
+      {
+        "id": "c1",
+        "author": "UltraInstinct_Kai",
+        "text": "The shockwave choreography when Goku dodges the Serious Punch is insane!",
+        "likes": 42,
+        "createdAt": "2026-12-22T18:30:00Z"
+      },
+      {
+        "id": "c2",
+        "author": "CapedBaldyStan",
+        "text": "Saitama still looked bored until the final clash 😂 peak crossover.",
+        "likes": 19,
+        "createdAt": "2026-12-23T02:15:00Z"
+      }
+    ],
+    "goku-ssj4-vs-saitama": [
+      {
+        "id": "c3",
+        "author": "GT_Enjoyer",
+        "text": "SSJ4 design still goes harder than every other form. 10x Kamehameha looked clean!",
+        "likes": 31,
+        "createdAt": "2026-12-22T20:10:00Z"
+      }
+    ],
+    "gojo-vs-12-anime": [
+      {
+        "id": "c4",
+        "author": "SixEyesDomain",
+        "text": "Infinity carried so hard until the final round 💀 Hollow Purple edit was fire.",
+        "likes": 64,
+        "createdAt": "2026-12-23T04:45:00Z"
+      }
+    ],
+    "saitama-vs-all-might": [
+      {
+        "id": "c5",
+        "author": "PlusUltra_Deku",
+        "text": "Respect to All Might for going all out even knowing the gap. DreamAI nailed the lighting.",
+        "likes": 53,
+        "createdAt": "2026-12-23T07:20:00Z"
+      }
+    ]
+  },
+  "polls": [
+    {
+      "id": "poll-gojo-goku",
+      "fighterA": "Gojo Satoru",
+      "universeA": "Jujutsu Kaisen",
+      "fighterB": "Son Goku (UI)",
+      "universeB": "Dragon Ball Super",
+      "tagline": "Can Ultra Instinct bypass Limitless & Infinity?",
+      "votes": 418,
+      "accent": "#00e5ff"
+    },
+    {
+      "id": "poll-sukuna-madara",
+      "fighterA": "Ryomen Sukuna",
+      "universeA": "Jujutsu Kaisen",
+      "fighterB": "Madara Uchiha",
+      "universeB": "Naruto Shippuden",
+      "tagline": "Malevolent Shrine vs Perfect Susanoo & Infinite Tsukuyomi.",
+      "votes": 352,
+      "accent": "#ff3b5c"
+    },
+    {
+      "id": "poll-naruto-ichigo",
+      "fighterA": "Naruto (Baryon Mode)",
+      "universeA": "Boruto / Naruto",
+      "fighterB": "Ichigo (True Bankai)",
+      "universeB": "Bleach: TYBW",
+      "tagline": "High-speed spiritual & chakra clash across dimensions.",
+      "votes": 289,
+      "accent": "#ff9f1c"
+    },
+    {
+      "id": "poll-saitama-beerus",
+      "fighterA": "Saitama",
+      "universeA": "One Punch Man",
+      "fighterB": "Lord Beerus",
+      "universeB": "Dragon Ball Super",
+      "tagline": "Gag-level limitless strength vs God of Destruction Hakai.",
+      "votes": 505,
+      "accent": "#a855f7"
+    }
+  ]
+}
